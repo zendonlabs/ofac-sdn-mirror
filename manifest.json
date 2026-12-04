@@ -1,10 +1,10 @@
 {
   "bytes": 29659526,
   "entry_count": 19630,
-  "fetched_at": "2026-12-04T09:09:50.579Z",
+  "fetched_at": "2026-12-04T19:43:12.041Z",
   "final_host": "wc2h-sls-prod-public-published.s3.us-gov-west-1.amazonaws.com",
   "publish_date": "2026-12-02",
-  "run_id": "47303928787",
+  "run_id": "47411188993",
   "sha256": "9f16afc9ae4af5bd81f984ceccc81774dbd3218def62bcd553dfd1e3aea87274",
   "source_url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/sdn.xml"
 }
